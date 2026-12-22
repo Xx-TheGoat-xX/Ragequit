@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>RAGEQUIT</title>
+<meta name="claude:search" content="Jeu de plateforme 2D troll en 3 mondes et 30 niveaux, joué au clavier ou au tactile. Monde 1 : une ville futuriste néon où l'on saute de toit en toit, avec contrôles inversés, plateformes qui fuient, blocs invisibles, presses et gravité inversée. Monde 2 : un désert de dunes orangées avec vers des sables géants, pigeons qui lâchent des fientes mortelles, murs qui poussent, tempêtes, mirages, faux écrans de pause et de plantage. Monde 3 : une station spatiale et un champ d'astéroïdes avec basse gravité capricieuse, météorites, portes de sas, clone qui te poursuit, lasers, portails, oxygène limité, compte à rebours truqué et fusée qui décolle sans toi. Dans la lignée des jeux à rage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#03030c;overflow:hidden;font-family:system-ui,sans-serif}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+  canvas{width:min(100vw,177.78vh);height:auto;display:block;background:#05041a}
+  #touch{position:fixed;bottom:14px;left:0;right:0;display:none;justify-content:space-between;padding:0 18px;pointer-events:none}
+  #touch>div{display:flex;gap:14px}
+  .tb{pointer-events:auto;width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:30px;
+      display:flex;align-items:center;justify-content:center;user-select:none;-webkit-user-select:none;touch-action:none}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="c" width="960" height="540"></canvas></div>
+<div id="touch">
+  <div><div class="tb" data-k="l">◀</div><div class="tb" data-k="r">▶</div></div>
+  <div class="tb" data-k="j">▲</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
